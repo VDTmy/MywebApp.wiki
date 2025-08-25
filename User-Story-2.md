@@ -3,5 +3,7 @@
 * install Composer
 ---
  composer create-project --prefer-dist laravel/laravel bookManagement
+# Ghép nối kiến thức của User Story 1 với minh họa cụ thể từ Project vừa tạo 
+# Phân tích Project Framework
 
 
