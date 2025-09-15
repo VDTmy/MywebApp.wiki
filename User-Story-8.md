@@ -40,6 +40,7 @@ class CreateUsersTable extends Migration
         Schema::dropIfExists('users');
     }
 }
+
 5. Chạy Migration
 
 Để chạy tất cả các migration chưa được thực hiện, bạn sử dụng lệnh:
