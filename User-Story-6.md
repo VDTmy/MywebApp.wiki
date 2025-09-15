@@ -10,8 +10,8 @@ Ví dụ: Khi bạn tạo bảng người dùng (users table) trong cơ sở d�
 2. Di chuyển cơ sở dữ liệu (Migration)
 
 Khái niệm: Di chuyển cơ sở dữ liệu cho phép bạn tạo và quản lý cấu trúc cơ sở dữ liệu một cách có tổ chức. Mỗi di chuyển có hai phương thức: up để thực hiện thay đổi và down để hoàn tác thay đổi.
-Ví dụ: 
 
+Ví dụ: 
 public function up()
 {
     Schema::create('users', function (Blueprint $table) {
