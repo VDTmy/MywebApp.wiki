@@ -7,4 +7,3 @@
 eg:
 ```php
 route::get('view_product', [AdminController::class, 'view_product'])->middleware(['auth', 'admin']);
-```php
