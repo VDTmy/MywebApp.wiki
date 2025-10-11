@@ -5,6 +5,6 @@
 - Thường được dùng để xem, truy xuất hoặc hiển thị thông tin.
 - Kết quả trả về thường ở dạng JSON hoặc XML để client dễ xử lý
 eg:
-php?
+```php
 route::get('view_product', [AdminController::class, 'view_product'])->middleware(['auth', 'admin']);
-php
+```php
