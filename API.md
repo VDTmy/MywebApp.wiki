@@ -1,0 +1,1 @@
+API GET là phương thức được dùng để lấy dữ liệu từ máy chủ trong giao tiếp giữa client và server. Khi gửi một yêu cầu GET, dữ liệu được truyền qua URL (thường là tham số truy vấn). Phương thức này không làm thay đổi dữ liệu trên server và thường được dùng để xem hoặc truy xuất thông tin. Kết quả trả về thường ở dạng JSON hoặc XML để client dễ xử lý.
