@@ -12,20 +12,8 @@ Ví dụ: Khi bạn tạo bảng người dùng (users table) trong cơ sở d�
 Khái niệm: Di chuyển cơ sở dữ liệu cho phép bạn tạo và quản lý cấu trúc cơ sở dữ liệu một cách có tổ chức. Mỗi di chuyển có hai phương thức: up để thực hiện thay đổi và down để hoàn tác thay đổi.
 
 Ví dụ: 
-public function up()
-{
-    Schema::create('users', function (Blueprint $table) {
-        $table->id();
-        $table->string('name');
-        $table->string('email')->unique();
-        $table->timestamps();
-    });
-}
+<img width="842" height="543" alt="image" src="https://github.com/user-attachments/assets/7f894157-949d-4553-af6a-fd85c66fe967" />
 
-public function down()
-{
-    Schema::dropIfExists('users');
-}
 Trong ví dụ này, phương thức up tạo bảng người dùng với các cột như name và email, trong khi phương thức down sẽ xóa bảng đó nếu cần.
 
 3. Seeder
@@ -37,6 +25,10 @@ public function run()
     \App\Models\User::factory(10)->create();
 }
 Ví dụ này sử dụng phương thức factory để tạo ra 10 người dùng ngẫu nhiên với dữ liệu ngẫu nhiên.
+
+ví dụ:
+<img width="640" height="272" alt="image" src="https://github.com/user-attachments/assets/a08483fe-5ef6-4df9-a08b-d7855a82f6cb" />
+
 4. Mẹo sử dụng Migration
 
 Khái niệm: Một số mẹo để sử dụng di chuyển cơ sở dữ liệu hiệu quả bao gồm việc sử dụng tên mô tả cho các tệp di chuyển, tài liệu hóa các mô hình và di chuyển, và sử dụng các mối quan hệ Eloquent để mô hình hóa mối quan hệ giữa các bảng.
