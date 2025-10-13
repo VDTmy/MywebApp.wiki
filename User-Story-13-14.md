@@ -8,6 +8,8 @@ eg:
 ```php
 route::get('view_product', [AdminController::class, 'view_product'])->middleware(['auth', 'admin']);
 ```
+<img width="1374" height="35" alt="image" src="https://github.com/user-attachments/assets/1667476d-3e8b-48d1-afa1-499dbc9de360" />
+
 2.API POST
 -API POST là phương thức dùng để gửi dữ liệu từ client lên máy chủ.
 -Dữ liệu được gửi trong phần thân (body) của yêu cầu, không hiển thị trên URL.
@@ -18,3 +20,4 @@ route::get('view_product', [AdminController::class, 'view_product'])->middleware
 ```php
 route::post('edit_product/{id}', [AdminController::class, 'edit_product'])->middleware(['auth', 'admin']);
 ```
+<img width="1254" height="46" alt="image" src="https://github.com/user-attachments/assets/caec26eb-2180-46a2-abc8-7cb108ddee3c" />
