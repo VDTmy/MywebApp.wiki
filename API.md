@@ -7,7 +7,7 @@
 eg:
 ```php
 route::get('view_product', [AdminController::class, 'view_product'])->middleware(['auth', 'admin']);
-
+```
 2.API POST
 -API POST là phương thức dùng để gửi dữ liệu từ client lên máy chủ.
 -Dữ liệu được gửi trong phần thân (body) của yêu cầu, không hiển thị trên URL.
