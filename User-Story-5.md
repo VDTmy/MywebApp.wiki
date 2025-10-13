@@ -19,10 +19,8 @@ Route::get('/', function () {
     return "Xin chào Laravel!";
 });
 
-// Route trả về View
-Route::get('/user', function () {
-    return view('user');
-});
+<img width="1887" height="997" alt="image" src="https://github.com/user-attachments/assets/78ace552-b3b3-4710-937b-6ea3af311377" />
+
 Route trong ứng dụng Web
 
  - thiết lập đường dẫn để bộ điều khiển (Controller) lấy, và hoặc xử lý và hoặc gửi dữ liệu (Model) ra bộ hiển thị (View)
@@ -47,17 +45,8 @@ class UserController extends Controller {
     }
 }
 Ví dụ View (resources/views/user/profile.blade.php):
+<img width="1223" height="502" alt="image" src="https://github.com/user-attachments/assets/6e8711ee-0a26-4385-80d1-87f8a5ba0f5d" />
 
-HTML
-<!DOCTYPE html>
-<html>
-<head>
-  <title>Thông tin người dùng</title>
-</head>
-<body>
-   <h1>Xin chào {{ $user->name }}</h1>
-</body>
-</html>
 ### 2.3 Database Migration
 Migration: quản lý cấu trúc CSDL bằng code (tạo bảng, thêm cột...).
 
@@ -70,21 +59,15 @@ Bash
 php artisan migrate           # chạy tất cả migration
 php artisan db:seed           # thêm dữ liệu mẫu
 php artisan migrate:refresh   # reset lại DB và migrate
-Ví dụ Migration:
 
-PHP
-public function up() {
-    Schema::create('users', function (Blueprint $table) {
-        $table->id();
-        $table->string('name');
-        $table->string('email')->unique();
-        $table->timestamps();
-    });
-}
 
-public function down() {
-    Schema::dropIfExists('users');
-}
+
+vdu:
+<img width="1202" height="525" alt="image" src="https://github.com/user-attachments/assets/0ba7e5c9-aff8-49eb-832d-4f680525a1a9" />
+
+
+
+
 ### 2.4 Eloquent ORM
 Eloquent: ORM trong Laravel, ánh xạ mỗi bảng DB thành một Model.
 
@@ -110,6 +93,11 @@ $course->update(['name' => 'Laravel nâng cao']);
 
 // Xóa
 $course->delete();
+
+vd:
+<img width="1099" height="503" alt="image" src="https://github.com/user-attachments/assets/575b1d0d-4ee5-4d7e-b36a-9f5193f8829d" />
+
+
 ### Tóm tắt
 Routing: điều hướng request tới controller hoặc view.
 
@@ -120,3 +108,6 @@ View (Blade): hiển thị giao diện động.
 Migration: quản lý cấu trúc CSDL.
 
 Eloquent ORM: thao tác với CSDL bằng cú pháp PHP.
+
+
+
