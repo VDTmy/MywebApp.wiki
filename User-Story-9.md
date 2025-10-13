@@ -30,6 +30,9 @@ class User extends Model
 
     protected $fillable = ['name', 'email']; // Các thuộc tính có thể được gán
 }
+ví dụ:
+<img width="673" height="517" alt="image" src="https://github.com/user-attachments/assets/f22b5d2e-ded2-4d28-8380-4e06f0446091" />
+
 
 4. Ví dụ về Eloquent ORM
 
