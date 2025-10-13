@@ -20,7 +20,7 @@ use App\Http\Controllers\PostController;
 Route::resource('posts', PostController::class);
 ```
 
-4.2 Controller CRUD
+## 4.2 Controller CRUD
 
 File: app/Http/Controllers/PostController.php
 
@@ -45,7 +45,7 @@ public function store(Request $request) {
 }
 
 ```
-4.3 View CRUD
+## 4.3 View CRUD
 Danh sách bài viết (resources/views/posts/index.blade.php)
 ```php
 @extends('layouts.app')
@@ -69,7 +69,7 @@ Danh sách bài viết (resources/views/posts/index.blade.php)
 @endsection
 ```
 
-4.4 Validation và CSRF
+## 4.4 Validation và CSRF
 
 Laravel tự động thêm token CSRF để chống tấn công giả mạo biểu mẫu.
 
